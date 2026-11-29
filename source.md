@@ -503,6 +503,7 @@ If you appreciate the content 📖, support projects visibility, give 👍| ⭐|
 - [Drift](https://github.com/simolus3/drift) - Drift is an easy to use, reactive, typesafe persistence library for Dart & Flutter by [
 Simon Binder](https://github.com/simolus3)
 - [ObjectBox](https://github.com/objectbox/objectbox-dart) - On-device database for fast cross-platform Dart object persistence by [ObjectBox](https://github.com/objectbox)
+- [Nitrite](https://github.com/nitrite/nitrite-flutter) - Embedded NoSQL document database with indexes, full-text search and transactions by [Nitrite](https://github.com/nitrite)
 
 ### Services
 

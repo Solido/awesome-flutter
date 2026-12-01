@@ -551,6 +551,7 @@ Simon Binder](https://github.com/simolus3)
 - [Animate Do](https://pub.dev/packages/animate_do) - Animation package inspired in Animate.css by [Fernando Herrera](https://twitter.com/Fernando_Her85).
 - [Funvas](https://github.com/creativecreatorormaybenot/funvas) [544⭐] - Create fun *time based canvas animations* by [creativecreatorormaybenot](https://twitter.com/creativemaybeno).
 - [Flutter Animate](https://pub.dev/packages/flutter_animate) [1070⭐] - A performant library that makes it simple to add almost any kind of animated effect by [gskinner](https://gskinner.com/).
+- [ExodeUI](https://github.com/exodeUI/exodeui) - Flutter runtime for the ExodeUI physics-driven animation engine, 220+ interactive mascots, and state-driven animated icons.
 
 
 ### Testing

@@ -97,7 +97,6 @@ If you appreciate the content 📖, support projects visibility, give 👍| ⭐|
 - [Firebase Chat](https://codelabs.developers.google.com/codelabs/flutter-firebase/#0) - Firebase integration by Google Code Labs.
 - [Flutter and Dart development](https://suragch.medium.com/flutter-and-dart-development-articles-981be9ef7b23) - Articles and tutorials by [Suragch](https://twitter.com/Suragch1).
 
-
 ### Beginner
 
 - [Roadmap to Flutter Development](https://github.com/olexale/flutter_roadmap) [5794⭐] - Visual roadmap with principles, patterns, and frameworks for Flutter newbies by [Olexandr Leuschenko](https://github.com/olexale).

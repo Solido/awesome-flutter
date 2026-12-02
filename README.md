@@ -96,7 +96,6 @@ If you appreciate the content 📖, support projects visibility, give 👍| ⭐|
 - [Animated Chat](https://codelabs.developers.google.com/codelabs/flutter/#0) - Building beautiful UIs by Google Code Labs.
 - [Firebase Chat](https://codelabs.developers.google.com/codelabs/flutter-firebase/#0) - Firebase integration by Google Code Labs.
 - [Flutter and Dart development](https://suragch.medium.com/flutter-and-dart-development-articles-981be9ef7b23) - Articles and tutorials by [Suragch](https://twitter.com/Suragch1).
-- [Flutter Flame Tutorial: Build Your First 2D Game](https://techstackgame.com/flutter-flame-game-tutorial-for-beginners/) - A beginner-friendly guide to the Flame 2D game engine for Flutter, covering the game loop, components, and keyboard input, by [Sawan Modi](https://techstackgame.com/author/sawan-modi/).
 
 
 ### Beginner

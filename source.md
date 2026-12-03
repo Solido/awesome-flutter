@@ -359,6 +359,7 @@ If you appreciate the content 📖, support projects visibility, give 👍| ⭐|
 
 ### Internationalization
 
+- [L10n Vision CLI](https://pub.dev/packages/l10n_vision_cli) - Offline CLI to export Figma text constraints to Flutter ARB files and catch RenderFlex localization overflows before release by [Mohit Bansal](https://github.com/mohititian)
 - [GenLang](https://github.com/KingWu/gen_lang) <!--stargazers:KingWu/gen_lang--> - Code generator for Internationalization by [King Wu](https://github.com/KingWu)
 - [Flutter Translate](https://github.com/bratan/flutter_translate) <!--stargazers:bratan/flutter_translate--> - Internationalization (i18n) library by [Florin Bratan](http://bratan.me)
 - [attranslate](https://github.com/fkirc/attranslate) - Semi-automated translation of ARB or JSON files by [fkirc](https://github.com/fkirc)

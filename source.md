@@ -766,6 +766,7 @@ This section contains libraries that take an experimental or unorthodox approach
 
 - [Flutter Events](https://flutterevents.com) - An open list of Flutter events by [@hillelcoren](https://twitter.com/hillelcoren)
 - [FlutterX](https://flutterx.com) - Searchable list of resources by [Hillel Coren](https://twitter.com/hillelcoren)
+- [Flutterverse](https://flutterverse.org) - Daily rankings and trends for Flutter & Dart packages, with a pubspec health checker and a community Hall of Fame by [Ye Lwin Oo](https://github.com/YeLwinOo-Steve)
 
 ### 🇦🇴 Angola
 - Facebook [Group](https://facebook.com/groups/556888664681938)

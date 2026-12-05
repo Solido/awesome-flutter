@@ -211,7 +211,7 @@ If you appreciate the content 📖, support projects visibility, give 👍| ⭐|
 
 #### Bottom Sheets
 - [Rubber Bottom Sheet](https://github.com/mcrovero/rubber) [566⭐] - Elastic material bottom sheet by [Mattia Crovero](https://github.com/mcrovero).
-- [Modal Bottom Sheet](https://github.com/jamesblasco/modal_bottom_sheet) [1959⭐] - Modal bottom sheet with Material, Cupertino iOS13 or custom appareance by [Jaime Blasco](https://github.com/jamesblasco).
+- [Modal Bottom Sheet](https://github.com/jamesblasco/modal_bottom_sheet) [1959⭐] - Modal bottom sheet with Material, Cupertino iOS13 or custom appearance by [Jaime Blasco](https://github.com/jamesblasco).
 
 #### Sliders
 

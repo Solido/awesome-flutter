@@ -658,6 +658,7 @@ This section contains libraries that take an experimental or unorthodox approach
 - [Fontify](https://github.com/westracer/fontify) [107⭐] - CLI tool to convert SVG icons to OTF font and generate Flutter-compatible class by [Igor Kharakhordin](https://github.com/westracer).
 - [FlutterGen](https://github.com/FlutterGen/flutter_gen) [1564⭐] - Assets code generator for your images, fonts, colors, etc — Get rid of String-based APIs.
 - [Very Good Cli](https://github.com/VeryGoodOpenSource/very_good_cli) [2304⭐] - Very Good Command Line Interface for Dart created by  [Very Good Ventures](https://github.com/VeryGoodOpenSource).
+- [OSV Supply Chain Vulnerabilities MCP](https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp) - Zero-key MCP server for auditing Pub and Dart packages against the OSV.dev advisory database by [theluckystrike](https://github.com/theluckystrike).
 - [Flutter Sidekick](https://github.com/leoafarias/sidekick)  [1673⭐] - Simple app to make Flutter development more delightful by [Leo Farias](https://github.com/leoafarias).
 - [Dart Code Metrics](https://github.com/dart-code-checker/dart-code-metrics) [863⭐] - Additional linter which reports code metrics, checks for anti-patterns and provides additional rules for the Dart analyzer by [Dart Code Checker team](https://github.com/dart-code-checker).
 - [Appainter](https://github.com/zeshuaro/appainter) [721⭐] - A material theme editor and generator for Flutter by [Joshua Tang](https://github.com/zeshuaro).

@@ -388,6 +388,7 @@ If you appreciate the content 📖, support projects visibility, give 👍| ⭐|
 - [Video Trimmer](https://github.com/sbis04/video_trimmer) <!--stargazers:sbis04/video_trimmer--> - Visualise and trim videos by [Souvik Biswas](https://github.com/sbis04)
 - [CamerAwesome](https://github.com/Apparence-io/camera_awesome) <!--stargazers:Apparence-io/camera_awesome--> - Community camera plugin rework by [Apparence.io studio](https://apparence.io)
 - [Video Editor](https://github.com/LeGoffMael/video_editor) <!--stargazers:LeGoffMael/video_editor--> - Edit (crop, trim, rotate) a video and its cover by [Maël Le Goff](https://github.com/LeGoffMael)
+- [Better Player Plus](https://github.com/SunnatilloShavkatov/better_player_plus) <!--stargazers:SunnatilloShavkatov/better_player_plus--> - Advanced video player with HLS, DASH, DRM, subtitles, PiP and caching by [Sunnatillo Shavkatov](https://github.com/SunnatilloShavkatov)
 
 #### Voice
 

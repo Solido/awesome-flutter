@@ -350,6 +350,7 @@ If you appreciate the content 📖, support projects visibility, give 👍| ⭐|
 ### Forms
 - [Form Builder](https://github.com/danvick/flutter_form_builder) <!--stargazers:danvick/flutter_form_builder--> - Framework that simplifies building forms, validating fields, reacting to changes, and collecting the final user input by [Danvick Miller](https://github.com/danvick)
 - [Reactive Forms](https://github.com/joanpablo/reactive_forms) <!--stargazers:joanpablo/reactive_forms--> - Model-driven approach to handling Forms inputs and validations, heavily inspired in Angular's Reactive Forms.
+- [Pinput](https://github.com/SunnatilloShavkatov/flutter_pinput) <!--stargazers:SunnatilloShavkatov/flutter_pinput--> - PIN code and OTP input with SMS autofill, clipboard paste and validation by [Sunnatillo Shavkatov](https://github.com/SunnatilloShavkatov)
 
 ### Analytics
 

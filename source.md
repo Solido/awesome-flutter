@@ -671,6 +671,7 @@ This section contains libraries that take an experimental or unorthodox approach
 - [Openreads](https://github.com/mateusz-bak/openreads-android) <!--stargazers:mateusz-bak/openreads-android--> - A simple privacy oriented mobile books tracker using Open Library API by [mateusz-bak](https://github.com/mateusz-bak)
 - [Table Habit](https://github.com/FriesI23/mhabit)  <!--stargazers:FriesI23/mhabit--> - A simple micro habit tracker made by [FriesI23](https://github.com/FriesI23)
 - [FluxDown](https://github.com/zerx-lab/FluxDown) <!--stargazers:zerx-lab/FluxDown--> - Multi-protocol download manager and free IDM alternative, powered by a Rust engine by [zerx-lab](https://github.com/zerx-lab)
+- [L×Box](https://github.com/Leadaxe/LxBox) <!--stargazers:Leadaxe/LxBox--> - VPN and proxy client for Android based on a sing-box fork by [Leadaxe](https://github.com/Leadaxe)
 
 ## Utilities
 

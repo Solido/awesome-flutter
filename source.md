@@ -672,6 +672,8 @@ This section contains libraries that take an experimental or unorthodox approach
 - [Table Habit](https://github.com/FriesI23/mhabit)  <!--stargazers:FriesI23/mhabit--> - A simple micro habit tracker made by [FriesI23](https://github.com/FriesI23)
 - [FluxDown](https://github.com/zerx-lab/FluxDown) <!--stargazers:zerx-lab/FluxDown--> - Multi-protocol download manager and free IDM alternative, powered by a Rust engine by [zerx-lab](https://github.com/zerx-lab)
 
+- [GitApps](https://github.com/lhjyxy/GitApps) - Android open-source app store for GitHub without a VPN: search English apps in Chinese, full UI auto-translation, one-stop download/install/update with Shizuku silent install. GPL-3.0, Android 9+, latest stable v1.6.3.0; personalized recommendations in development.
+
 ## Utilities
 
 - [Launcher Icons](https://github.com/franzsilva/flutter_launcher_icons) - Generate your launcher icons easily by [Mark O'Sullivan](https://github.com/MarkOSullivan94) and [Franz Silva](https://github.com/franzsilva)

@@ -356,6 +356,7 @@ If you appreciate the content 📖, support projects visibility, give 👍| ⭐|
 - [Usage](https://github.com/dart-lang/usage) <!--stargazers:dart-lang/usage--> - Google Analytics wrapper for command-line, web, and Flutter apps
 - [Firebase Analytics](https://github.com/FirebaseExtended/flutterfire/tree/master/packages/firebase_analytics) - Connect to Firebase Analytics API
 - [Pure Mixpanel](https://github.com/seenickcode/pure_mixpanel) <!--stargazers:seenickcode/pure_mixpanel--> - Analytics for the popular [Mixpanel.com](https://mixpanel.com) [Nick Manning](https://twitter.com/seenickcode)
+- [Caliper APM](https://github.com/caliper-apm/caliper) <!--stargazers:caliper-apm/caliper--> - Self-hosted performance monitoring with separate UI and raster frame timings by [Caliper APM](https://github.com/caliper-apm)
 
 ### Internationalization
 
